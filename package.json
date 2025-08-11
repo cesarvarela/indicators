@@ -1,0 +1,54 @@
+{
+  "name": "@cesarvarela/indicators",
+  "version": "1.0.0",
+  "description": "Technical indicators for financial and time series analysis",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format cjs,esm --clean",
+    "dev": "tsup src/index.ts --dts --format cjs,esm --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "technical-indicators",
+    "trading",
+    "finance",
+    "rsi",
+    "macd",
+    "bollinger-bands",
+    "sma",
+    "ema",
+    "atr",
+    "obv",
+    "time-series",
+    "quantitative-finance",
+    "algorithmic-trading"
+  ],
+  "author": "Cesar Varela",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cesarvarela/indicators"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  }
+}
